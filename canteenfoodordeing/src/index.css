@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom Toast Styles */
+.custom-toast {
+  @apply rounded-2xl shadow-lg border border-gray-100;
+  background: white !important;
+  min-height: 60px;
+}
+
+.custom-toast-body {
+  @apply text-sm font-medium text-gray-800;
+  padding: 12px 16px !important;
+}
+
+.custom-toast-progress {
+  background: linear-gradient(to right, #f97316, #ea580c) !important;
+}
+
+.Toastify__toast--success {
+  @apply border-green-200;
+  background: white !important;
+}
+
+.Toastify__toast--success .custom-toast-body {
+  @apply text-green-700;
+}
+
+.Toastify__toast--error {
+  @apply border-red-200;
+  background: white !important;
+}
+
+.Toastify__toast--error .custom-toast-body {
+  @apply text-red-700;
+}
+
+.Toastify__toast--info {
+  @apply border-blue-200;
+  background: white !important;
+}
+
+.Toastify__toast--info .custom-toast-body {
+  @apply text-blue-700;
+}
+
+.Toastify__toast--warning {
+  @apply border-yellow-200;
+  background: white !important;
+}
+
+.Toastify__toast--warning .custom-toast-body {
+  @apply text-yellow-700;
+}
